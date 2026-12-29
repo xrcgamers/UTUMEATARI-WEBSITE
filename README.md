@@ -1,16 +1,13 @@
-# UTUME ATARI AFRICA — minimal redesign
+# UTUME ATARI AFRICA — minimal redesign v2
 
-Two-page static site: index.html and contact.html. Uses HTML, CSS and vanilla JavaScript with no npm dependencies or external font requests. Works with Cloudflare static assets and common static hosts.
-
-## Preview
-Open index.html in a browser or run python -m http.server 8000 from this folder. Open http://localhost:8000.
+Two self-contained HTML pages, with embedded CSS, JavaScript, compressed WebP images and favicon. No npm build. Original CSS, JavaScript and assets are also included as editable source material. Changes to those source files must be copied into the inline HTML versions before publishing.
 
 ## Deploy
-Back up the existing GitHub version or create a separate branch. Copy index.html, contact.html, styles.css, script.js and the complete assets/ folder to the existing deployed asset folder (previous Cloudflare build used utumeatari/). Commit for review. Keep your existing Cloudflare deployment path pointed at that folder.
+Back up the original GitHub site or use a branch for review. Upload index.html and contact.html into the existing Cloudflare deployed asset directory (previously utumeatari/). Both pages contain their own assets; also upload assets/favicon.ico as favicon.ico at the asset root if desired for legacy browsers. Keep the existing build path.
 
-## Content notes
-Program descriptions, values and email were taken from the supplied website. Verify the email address and Kampala location before public launch. No invented outcomes, project photographs or impact metrics have been added. The generated hero photograph is illustrative, not documentary evidence of actual organisational work; replace with authorised photography if available.
+## Preview
+Open index.html from the extracted folder, or run python -m http.server 8000 in that folder and open http://localhost:8000.
 
-The contact form creates a mail draft in the visitor's email app. It does not send or store messages through a backend. A verified email delivery provider and backend would be needed for direct submissions. No payment integrations are included.
+The generated hero and program photos are illustrative, not evidence of organisation activity. Replace with authorised real images if available. Verify the email address and location before publication. The contact form opens an email draft; no backend submission, analytics or payments are configured.
 
-Motion uses CSS, IntersectionObserver and requestAnimationFrame; reduced-motion preference disables nonessential movement.
+Reduced-motion mode removes nonessential movement. Program thumbnails remain visible when accordions are collapsed.
